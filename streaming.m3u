@@ -1437,6 +1437,8 @@ https://jmp2.uk/stvp-ITBA33000374G
 https://jmp2.uk/stvp-IT900013AJ
 #EXTINF:-1 channel-id="64ec5c6644fe100009d114ae" tvg-id="64ec5c6644fe100009d114ae" tvg-chno="420" tvg-name="Affare Fatto" tvg-logo="https://images.pluto.tv/channels/64ec5c6644fe100009d114ae/colorLogoPNG.png" group-title="Intrattenimento",Affare Fatto
 https://jmp2.uk/plu-64ec5c6644fe100009d114ae.m3u8
+#EXTINF:-1 channel-id="685a807bd6388ff720b7e3ac" tvg-id="685a807bd6388ff720b7e3ac" tvg-chno="50" tvg-name="BBC Earth" tvg-logo="https://images.pluto.tv/channels/685a807bd6388ff720b7e3ac/colorLogoPNG_1751984592523.png" group-title="Intrattenimento",BBC Earth
+https://jmp2.uk/plu-685a807bd6388ff720b7e3ac.m3u8
 #EXTINF:-1 channel-id="IT5100003XM" tvg-id="IT5100003XM" tvg-chno="4078" tvg-name="BEAUTY CHANNEL" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/BEAUTY%20CHANNEL.png" group-title="Intrattenimento",BEAUTY CHANNEL
 https://jmp2.uk/stvp-IT5100003XM
 #EXTINF:-1 channel-id="6a6880d2ec8f486bf0e69800" tvg-id="6a6880d2ec8f486bf0e69800" tvg-chno="445" tvg-name="Black Beard Project" tvg-logo="https://images.pluto.tv/channels/6a6880d2ec8f486bf0e69800/colorLogoPNG_1789049971003.png" group-title="Intrattenimento",Black Beard Project
