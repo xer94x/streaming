@@ -1423,6 +1423,8 @@ https://jmp2.uk/stvp-ITBC1100002ZU
 https://jmp2.uk/stvp-IT300005J9
 #EXTINF:-1 channel-id="IT300004KM" tvg-id="IT300004KM" tvg-chno="4998" tvg-name="Sony One Film d’azione" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Sony%20One%20Film%20d%E2%80%99azione.png" group-title="Film",Sony One Film d’azione
 https://jmp2.uk/stvp-IT300004KM
+#EXTINF:-1 channel-id="IT4600001JQ" tvg-id="IT4600001JQ" tvg-chno="4994" tvg-name="Storie" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Storie.png" group-title="Film",Storie
+https://jmp2.uk/stvp-IT4600001JQ
 #EXTINF:-1 channel-id="ITBA3300048YJ" tvg-id="ITBA3300048YJ" tvg-chno="4939" tvg-name="Trailers" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Trailers.png" group-title="Film",Trailers
 https://jmp2.uk/stvp-ITBA3300048YJ
 #EXTINF:-1 channel-id="ITBC11000047F" tvg-id="ITBC11000047F" tvg-chno="4902" tvg-name="Velvet" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Velvet.png" group-title="Film",Velvet
@@ -1465,7 +1467,7 @@ https://jmp2.uk/stvp-ITBD600002HT
 https://jmp2.uk/plu-690cb9140d121b44ad925ac9.m3u8
 #EXTINF:-1 channel-id="IT3200006YF" tvg-id="IT3200006YF" tvg-chno="4076" tvg-name="Mudù - Risate dal Sud" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Mud%C3%B9%20-%20Risate%20dal%20Sud.png" group-title="Intrattenimento",Mudù - Risate dal Sud
 https://jmp2.uk/stvp-IT3200006YF
-#EXTINF:-1 channel-id="IT9000060Q" tvg-id="IT9000060Q" tvg-chno="4067" tvg-name="NOVE" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/NOVE.png" group-title="Intrattenimento",NOVE
+#EXTINF:-1 channel-id="IT9000060Q" tvg-id="IT9000060Q" tvg-chno="4002" tvg-name="NOVE" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/NOVE.png" group-title="Intrattenimento",NOVE
 https://jmp2.uk/stvp-IT9000060Q
 #EXTINF:-1 channel-id="ITAJ4500022GD" tvg-id="ITAJ4500022GD" tvg-chno="4171" tvg-name="People Are Awesome" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/People%20Are%20Awesome.png" group-title="Intrattenimento",People Are Awesome
 https://jmp2.uk/stvp-ITAJ4500022GD
@@ -1477,7 +1479,7 @@ https://jmp2.uk/plu-67e3b0d2443f0671bc8a1297.m3u8
 https://jmp2.uk/stvp-IT1200003NR
 #EXTINF:-1 channel-id="IT900007I0" tvg-id="IT900007I0" tvg-chno="4069" tvg-name="Real time" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Real%20time.png" group-title="Intrattenimento",Real time
 https://jmp2.uk/stvp-IT900007I0
-#EXTINF:-1 channel-id="IT3000010NB" tvg-id="IT3000010NB" tvg-chno="4063" tvg-name="RTL 102.5" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/RTL%20102.5.png" group-title="Intrattenimento",RTL 102.5
+#EXTINF:-1 channel-id="IT3000010NB" tvg-id="IT3000010NB" tvg-chno="4003" tvg-name="RTL 102.5" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/RTL%20102.5.png" group-title="Intrattenimento",RTL 102.5
 https://jmp2.uk/stvp-IT3000010NB
 #EXTINF:-1 channel-id="IT300001586" tvg-id="IT300001586" tvg-chno="4064" tvg-name="RTL 102.5 Radio Freccia" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/RTL%20102.5%20Radio%20Freccia.png" group-title="Intrattenimento",RTL 102.5 Radio Freccia
 https://jmp2.uk/stvp-IT300001586
@@ -1509,7 +1511,7 @@ https://jmp2.uk/plu-6661739641af6400080cd8f1.m3u8
 https://rakuten.xer94x.workers.dev/fashion-tv/index.m3u8?lang=ENG
 #EXTINF:-1 channel-id="IT90001094" tvg-id="IT90001094" tvg-chno="4521" tvg-name="Foodnetwork" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Foodnetwork.png" group-title="Lifestyle",Foodnetwork
 https://jmp2.uk/stvp-IT90001094
-#EXTINF:-1 channel-id="IT500011RG" tvg-id="IT500011RG" tvg-chno="4002" tvg-name="Gambero Rosso" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Gambero%20Rosso.png" group-title="Lifestyle",Gambero Rosso
+#EXTINF:-1 channel-id="IT500011RG" tvg-id="IT500011RG" tvg-chno="4516" tvg-name="Gambero Rosso" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Gambero%20Rosso.png" group-title="Lifestyle",Gambero Rosso
 https://jmp2.uk/stvp-IT500011RG
 #EXTINF:-1 channel-id="6971fc07c945e6e4e5bc46bf" tvg-id="6971fc07c945e6e4e5bc46bf" tvg-chno="810" tvg-name="Gambero Rosso" tvg-logo="https://images.pluto.tv/channels/6971fc07c945e6e4e5bc46bf/colorLogoPNG_1771841506820.png" group-title="Lifestyle",Gambero Rosso
 https://jmp2.uk/plu-6971fc07c945e6e4e5bc46bf.m3u8
@@ -1639,7 +1641,7 @@ https://jmp2.uk/stvp-ITBD1900010JL
 https://jmp2.uk/stvp-ITBC210000200
 #EXTINF:-1 tvg-id="ITBC210000200" tvg-name="Vevo '90s & '00s" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/0713974d-c554-483b-9045-69bc873d9bcb.jpeg" tvg-chno="558" group-title="Musica",Vevo '90s & '00s
 https://rakuten.xer94x.workers.dev/vevo-pop-90-00-it/index.m3u8?lang=ITA
-#EXTINF:-1 channel-id="IT3600009KN" tvg-id="IT3600009KN" tvg-chno="4003" tvg-name="Vevo Natale" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Vevo%20Natale.png" group-title="Musica",Vevo Natale
+#EXTINF:-1 channel-id="IT3600009KN" tvg-id="IT3600009KN" tvg-chno="4681" tvg-name="Vevo Natale" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Vevo%20Natale.png" group-title="Musica",Vevo Natale
 https://jmp2.uk/stvp-IT3600009KN
 #EXTINF:-1 channel-id="ITBC2100001G9" tvg-id="ITBC2100001G9" tvg-chno="4682" tvg-name="Vevo Pop" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Vevo%20Pop.png" group-title="Musica",Vevo Pop
 https://jmp2.uk/stvp-ITBC2100001G9
@@ -1821,8 +1823,6 @@ https://rakuten.xer94x.workers.dev/sony-one-comedy-tv-ita/index.m3u8?lang=ITA
 https://rakuten.xer94x.workers.dev/alarm-for-cobra-rakuten-tv/index.m3u8?lang=ITA
 #EXTINF:-1 channel-id="65cb73d33ba51e00084cabad" tvg-id="65cb73d33ba51e00084cabad" tvg-chno="355" tvg-name="Star Trek: Voyager" tvg-logo="https://images.pluto.tv/channels/65cb73d33ba51e00084cabad/colorLogoPNG.png" group-title="Serie TV",Star Trek: Voyager
 https://jmp2.uk/plu-65cb73d33ba51e00084cabad.m3u8
-#EXTINF:-1 channel-id="IT4600001JQ" tvg-id="IT4600001JQ" tvg-chno="4994" tvg-name="Storie" tvg-logo="https://raw.githubusercontent.com/xer94x/tv/main/loghi/Storie.png" group-title="Serie TV",Storie
-https://jmp2.uk/stvp-IT4600001JQ
 #EXTINF:-1 channel-id="67b482d52f8d3da5924857c6" tvg-id="67b482d52f8d3da5924857c6" tvg-chno="100" tvg-name="Streghe" tvg-logo="https://images.pluto.tv/channels/67b482d52f8d3da5924857c6/colorLogoPNG.png" group-title="Serie TV",Streghe
 https://jmp2.uk/plu-67b482d52f8d3da5924857c6.m3u8
 #EXTINF:-1 channel-id="62e8d5369e48940007fc1dc1" tvg-id="62e8d5369e48940007fc1dc1" tvg-chno="340" tvg-name="The Asylum" tvg-logo="https://images.pluto.tv/channels/62e8d5369e48940007fc1dc1/colorLogoPNG.png" group-title="Serie TV",The Asylum
@@ -2103,6 +2103,8 @@ https://jmp2.uk/rok-e3cd976116d5578ab9be32baa738ade2.m3u8
 https://jmp2.uk/rok-bdb3cb29453a137748dfaeadae2f9d2b.m3u8
 #EXTINF:-1 channel-id="017397f76bae510a8a9800c4b94eaa40" tvg-id="017397f76bae510a8a9800c4b94eaa40" tvg-chno="5067" tvg-name="ViX Cine Club" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/017397f76bae510a8a9800c4b94eaa40/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704751574192_CineClub_RokuHub_260x147_White.png" group-title="Comedy",ViX Cine Club
 https://jmp2.uk/rok-017397f76bae510a8a9800c4b94eaa40.m3u8
+#EXTINF:-1 channel-id="f668a99498363fe999f54cb097ae4163" tvg-id="f668a99498363fe999f54cb097ae4163" tvg-chno="5126" tvg-name="Archivos Forenses" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f668a99498363fe999f54cb097ae4163/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794005617097_ArchivosForenses_HUDlogo_centered_260x147.png" group-title="Crime",Archivos Forenses
+https://jmp2.uk/rok-f668a99498363fe999f54cb097ae4163.m3u8
 #EXTINF:-1 channel-id="0141916713c53d074650f14e2c9ff61e" tvg-id="0141916713c53d074650f14e2c9ff61e" tvg-chno="2505" tvg-name="Britbox Mysteries" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0141916713c53d074650f14e2c9ff61e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1786387368055_ROKU_BBX_MYST_HUD_LOGO_260x147.png" group-title="Crime",Britbox Mysteries
 https://jmp2.uk/rok-0141916713c53d074650f14e2c9ff61e.m3u8
 #EXTINF:-1 channel-id="5b18fd4082c85d698f6f71702d82be28" tvg-id="5b18fd4082c85d698f6f71702d82be28" tvg-chno="5090" tvg-name="COPS en Español" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5b18fd4082c85d698f6f71702d82be28/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1694471259398_COPSenESPANOL_Image_HUD_2_Meela_Hice.png" group-title="Crime",COPS en Español
@@ -2167,8 +2169,6 @@ https://jmp2.uk/rok-ccfcc3307fa908684a95bf9643b1b935.m3u8
 https://jmp2.uk/rok-aee4056540505e84a2196b4d2263b745.m3u8
 #EXTINF:-1 channel-id="7b9a45d26315568a98a2b136972bde8d" tvg-id="7b9a45d26315568a98a2b136972bde8d" tvg-chno="3409" tvg-name="WildEarth" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/7b9a45d26315568a98a2b136972bde8d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1666307358347_WildEarth_HUD_logo_260x147_Center_aligned.png" group-title="Documentari",WildEarth
 https://jmp2.uk/rok-7b9a45d26315568a98a2b136972bde8d.m3u8
-#EXTINF:-1 channel-id="5396bbd4038fd1901a9a7a63af4f2441" tvg-id="5396bbd4038fd1901a9a7a63af4f2441" tvg-chno="5108" tvg-name="Andromeda" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/5396bbd4038fd1901a9a7a63af4f2441/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787712267766_Andromeda_HUDlogo_centered_260x147.png" group-title="Film",Andromeda
-https://jmp2.uk/rok-5396bbd4038fd1901a9a7a63af4f2441.m3u8
 #EXTINF:-1 channel-id="79eb3a43680e5a9f9689fee074502a3b" tvg-id="79eb3a43680e5a9f9689fee074502a3b" tvg-chno="5015" tvg-name="Cine Romantico" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/79eb3a43680e5a9f9689fee074502a3b/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1661549410243_cineRomantico_HUDlogo_centered_260x147.png" group-title="Film",Cine Romantico
 https://jmp2.uk/rok-79eb3a43680e5a9f9689fee074502a3b.m3u8
 #EXTINF:-1 channel-id="447d63b6da208bb796b69f0383c474a1" tvg-id="447d63b6da208bb796b69f0383c474a1" tvg-chno="5048" tvg-name="Danger TV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/447d63b6da208bb796b69f0383c474a1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1728505178821_dangertv_hud.png" group-title="Film",Danger TV
@@ -2185,6 +2185,8 @@ https://jmp2.uk/rok-349e0f0840cf21b888bff327b41a2413.m3u8
 https://jmp2.uk/rok-eb1dbd690001553eacdf32d7b155b933.m3u8
 #EXTINF:-1 channel-id="396f57d10b5d5ec98648f810dcbe1f11" tvg-id="396f57d10b5d5ec98648f810dcbe1f11" tvg-chno="5070" tvg-name="ViX Novelas de romance" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/396f57d10b5d5ec98648f810dcbe1f11/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704751803812_NovelasDeRomance_RokuHub_260x147_White.png" group-title="Film",ViX Novelas de romance
 https://jmp2.uk/rok-396f57d10b5d5ec98648f810dcbe1f11.m3u8
+#EXTINF:-1 channel-id="95f8b0c975d1ed29578b6d499928cbd1" tvg-id="95f8b0c975d1ed29578b6d499928cbd1" tvg-chno="4363" tvg-name="Bargain Hunt" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/95f8b0c975d1ed29578b6d499928cbd1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794004016949_ROKU_BARGAIN_HUNT_HUD_LOGO_260x147.png" group-title="Intrattenimento",Bargain Hunt
+https://jmp2.uk/rok-95f8b0c975d1ed29578b6d499928cbd1.m3u8
 #EXTINF:-1 channel-id="562baf35c5da56cc91cdea41537b43f9" tvg-id="562baf35c5da56cc91cdea41537b43f9" tvg-chno="4300" tvg-name="BUZZR" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/562baf35c5da56cc91cdea41537b43f9/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1654733081445_BUZZR_ROKU_HUD-MONO_260X147-2021RB.png" group-title="Intrattenimento",BUZZR
 https://jmp2.uk/rok-562baf35c5da56cc91cdea41537b43f9.m3u8
 #EXTINF:-1 channel-id="285f3ba210e8561fa5261af0871ace90" tvg-id="285f3ba210e8561fa5261af0871ace90" tvg-chno="2209" tvg-name="Haunt TV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/285f3ba210e8561fa5261af0871ace90/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1659563088420_HauntTVLogo_260x147_copy.png" group-title="Intrattenimento",Haunt TV
@@ -2315,6 +2317,8 @@ https://jmp2.uk/rok-45d1a1d195389ccd95894d31b7d8627d.m3u8
 https://jmp2.uk/rok-5e709cfe55d955ec899903cde681a5a4.m3u8
 #EXTINF:-1 channel-id="b3eb95a883bfcd7b458d9ec965cedb35" tvg-id="b3eb95a883bfcd7b458d9ec965cedb35" tvg-chno="5043" tvg-name="Barça 24H" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b3eb95a883bfcd7b458d9ec965cedb35/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1793740749944_Barca24h_260x147_HUD.png" group-title="Serie TV",Barça 24H
 https://jmp2.uk/rok-b3eb95a883bfcd7b458d9ec965cedb35.m3u8
+#EXTINF:-1 channel-id="b303cec301d263aec839829966112628" tvg-id="b303cec301d263aec839829966112628" tvg-chno="2517" tvg-name="BBC Drama" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b303cec301d263aec839829966112628/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794003987416_ROKU_BBC_DRAMA_HUD_LOGO_260x147.png" group-title="Serie TV",BBC Drama
+https://jmp2.uk/rok-b303cec301d263aec839829966112628.m3u8
 #EXTINF:-1 channel-id="6d4ae9d9d0df5122a0811cff961b24b2" tvg-id="6d4ae9d9d0df5122a0811cff961b24b2" tvg-chno="4906" tvg-name="Best of Dr. Phil" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/6d4ae9d9d0df5122a0811cff961b24b2/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1788989824482_Roku_Image_HUD_1_260x147px.png" group-title="Serie TV",Best of Dr. Phil
 https://jmp2.uk/rok-6d4ae9d9d0df5122a0811cff961b24b2.m3u8
 #EXTINF:-1 channel-id="83d43dc731781826c0e004c1fa879a5f" tvg-id="83d43dc731781826c0e004c1fa879a5f" tvg-chno="4512" tvg-name="Braxton Family Values" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/83d43dc731781826c0e004c1fa879a5f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1763398151629_WEtv_BFV_ChannelLogo_EPG_260x147_InfoHUD2_Horiz_efefef_Bill_Watts.png" group-title="Serie TV",Braxton Family Values
@@ -2395,8 +2399,6 @@ https://jmp2.uk/rok-d1e4e369eda359c897e1fdfd8286b19b.m3u8
 https://jmp2.uk/rok-bcd2f34b280f5bae874ed3b487a96e96.m3u8
 #EXTINF:-1 channel-id="93f5a4f02ad22cf28104ffc6726e9e82" tvg-id="93f5a4f02ad22cf28104ffc6726e9e82" tvg-chno="2525" tvg-name="Murdoch Mysteries" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/93f5a4f02ad22cf28104ffc6726e9e82/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787963205316_MurdochMysteries_Roku_HUD_efefef.png" group-title="Serie TV",Murdoch Mysteries
 https://jmp2.uk/rok-93f5a4f02ad22cf28104ffc6726e9e82.m3u8
-#EXTINF:-1 channel-id="f04f8db430242735a3270d72f0091a73" tvg-id="f04f8db430242735a3270d72f0091a73" tvg-chno="5120" tvg-name="Mutant X" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/f04f8db430242735a3270d72f0091a73/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787161966872_mutant_x_logo_hud.png" group-title="Serie TV",Mutant X
-https://jmp2.uk/rok-f04f8db430242735a3270d72f0091a73.m3u8
 #EXTINF:-1 channel-id="be3c81de355c56f89cbf99301735cfd2" tvg-id="be3c81de355c56f89cbf99301735cfd2" tvg-chno="1719" tvg-name="My Time Movie Network" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/be3c81de355c56f89cbf99301735cfd2/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1654727499791_MyTime_Roku_ChannelLogos_260x147.png" group-title="Serie TV",My Time Movie Network
 https://jmp2.uk/rok-be3c81de355c56f89cbf99301735cfd2.m3u8
 #EXTINF:-1 channel-id="d216c2141a835cfcbe34a7d1b7d2e078" tvg-id="d216c2141a835cfcbe34a7d1b7d2e078" tvg-chno="4905" tvg-name="Nosey" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d216c2141a835cfcbe34a7d1b7d2e078/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1657584797446_Nosey_TRC_Logo_260x147.png" group-title="Serie TV",Nosey
@@ -2423,6 +2425,8 @@ https://jmp2.uk/rok-73991aa61267bcc005a855c7b6303afc.m3u8
 https://jmp2.uk/rok-f8f717f72440fb688192f83faa71a8ab.m3u8
 #EXTINF:-1 channel-id="d12329eda6e3dcc1f42ce2a350a4623d" tvg-id="d12329eda6e3dcc1f42ce2a350a4623d" tvg-chno="6204" tvg-name="Stingray Naturescape" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d12329eda6e3dcc1f42ce2a350a4623d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1750260369972_Stingray_naturescape_HUDlogo_centered_260x147.png" group-title="Serie TV",Stingray Naturescape
 https://jmp2.uk/rok-d12329eda6e3dcc1f42ce2a350a4623d.m3u8
+#EXTINF:-1 channel-id="85cd1245cb426c4f6d1a98700b2a3ca1" tvg-id="85cd1245cb426c4f6d1a98700b2a3ca1" tvg-chno="5125" tvg-name="Stingray Pop Mexicano 80s" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/85cd1245cb426c4f6d1a98700b2a3ca1/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794004904908_StingrayPopMexicano80s_HUDlogo_centered_260x147.png" group-title="Serie TV",Stingray Pop Mexicano 80s
+https://jmp2.uk/rok-85cd1245cb426c4f6d1a98700b2a3ca1.m3u8
 #EXTINF:-1 channel-id="8b564fb868f8f1d49a1986123724ef18" tvg-id="8b564fb868f8f1d49a1986123724ef18" tvg-chno="6206" tvg-name="Stingray Stargaze" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8b564fb868f8f1d49a1986123724ef18/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1750260428060_StingrayStargaze_HUDlogo_centered_260x147.png" group-title="Serie TV",Stingray Stargaze
 https://jmp2.uk/rok-8b564fb868f8f1d49a1986123724ef18.m3u8
 #EXTINF:-1 channel-id="79876f8f79d0394ba8982259393e5e32" tvg-id="79876f8f79d0394ba8982259393e5e32" tvg-chno="6205" tvg-name="Stingray Zen Life" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/79876f8f79d0394ba8982259393e5e32/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1750260443435_StingrayZENlife_HUDlogo_centered_260x147.png" group-title="Serie TV",Stingray Zen Life
@@ -2529,6 +2533,8 @@ https://jmp2.uk/rok-a208207740dabd5e846e107b84db9123.m3u8
 https://jmp2.uk/rok-ca25dfba8ba45a1bb277c8b0ca8f56c4.m3u8
 #EXTINF:-1 channel-id="c5e8a74546771de365652cd053f73351" tvg-id="c5e8a74546771de365652cd053f73351" tvg-chno="1205" tvg-name="Red Bull TV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c5e8a74546771de365652cd053f73351/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1747061731258_260x147_hud_rbtv_logo.png" group-title="Sport",Red Bull TV
 https://jmp2.uk/rok-c5e8a74546771de365652cd053f73351.m3u8
+#EXTINF:-1 channel-id="fce0a9a6ddc2ab7d44ecfea7037180b3" tvg-id="fce0a9a6ddc2ab7d44ecfea7037180b3" tvg-chno="1216" tvg-name="Ski & Snowboard World Cup" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/fce0a9a6ddc2ab7d44ecfea7037180b3/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1794004568042_S_SWC_HUD_logo_260x147_centre_aligned.png" group-title="Sport",Ski & Snowboard World Cup
+https://jmp2.uk/rok-fce0a9a6ddc2ab7d44ecfea7037180b3.m3u8
 #EXTINF:-1 channel-id="62f1cd0d4c395a2a8ab72cff688666a0" tvg-id="62f1cd0d4c395a2a8ab72cff688666a0" tvg-chno="810" tvg-name="SPORTSGRID" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/62f1cd0d4c395a2a8ab72cff688666a0/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1668537442136_ROKU-SPORTSGRID-LIVE-HUD-LOGO-EFEFEF.png" group-title="Sport",SPORTSGRID
 https://jmp2.uk/rok-62f1cd0d4c395a2a8ab72cff688666a0.m3u8
 #EXTINF:-1 channel-id="11c7c3660c6b6f18a21838fd404a7a1d" tvg-id="11c7c3660c6b6f18a21838fd404a7a1d" tvg-chno="2213" tvg-name="Stargate" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/11c7c3660c6b6f18a21838fd404a7a1d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1749756384598_Stargate_HUDLogo_Centered_260x147.png" group-title="Sport",Stargate
