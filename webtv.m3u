@@ -290,7 +290,7 @@ https://viamotionhsi.netplus.ch/live/eds/bbc3cbbc/browser-HLS8/bbc3cbbc.m3u8
 https://viamotionhsi.netplus.ch/live/eds/bbc4cbeebies/browser-HLS8/bbc4cbeebies.m3u8
 #EXTINF:-1 tvg-id="bbcworld.uk" tvg-logo="https://picserve.netplus.ch/channels/bbcworld.png" tvg-country="EN" tvg-language="english" group-title="news",BBC NEWS HD
 https://viamotionhsi.netplus.ch/live/eds/bbcworld/browser-HLS8/bbcworld.m3u8
-#EXTREM #EXTINF:-1 tvg-id="itv.uk" tvg-logo="https://picserve.netplus.ch/channels/itv.png" tvg-country="EN" tvg-language="english" group-title="generalist",itv1 HD
+#EXTINF:-1 tvg-id="itv.uk" tvg-logo="https://picserve.netplus.ch/channels/itv.png" tvg-country="EN" tvg-language="english" group-title="generalist",itv1 HD
 http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8
 #EXTREM https://viamotionhsi.netplus.ch/live/eds/itv/browser-HLS8/itv.m3u8
 #EXTINF:-1 tvg-id="itv2.uk" tvg-logo="https://picserve.netplus.ch/channels/itv2.png" tvg-country="EN" tvg-language="english" group-title="generalist",itv2 HD
@@ -319,8 +319,9 @@ https://viamotionhsi.netplus.ch/live/eds/quest/browser-HLS8/quest.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="channel5.uk" tvg-logo="https://picserve.netplus.ch/channels/channel5.png" tvg-country="EN" tvg-language="english" group-title="generalist",channel5 HD
 https://viamotionhsi.netplus.ch/live/eds/channel5/browser-HLS8/channel5.m3u8
-#EXTINF:-1 tvg-id="film4.uk" tvg-logo="https://picserve.netplus.ch/channels/film4.png" tvg-country="EN" tvg-language="english" group-title="movie",FILM4
-https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8
+#EXTINF:-1 tvg-id="film4.uk" tvg-logo="https://picserve.netplus.ch/channels/film4.png" tvg-country="EN" tvg-language="english" group-title="movie",FILM4 HD
+http://edge01.cdn.omxx.net/live/en/uk/unit/film_4/index.m3u8
+#EXTREM https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8
 #EXTINF:-1 tvg-id="more4.uk" tvg-logo="https://picserve.netplus.ch/channels/more4.png" tvg-country="EN" tvg-language="english" group-title="generalist",More4
 https://viamotionhsi.netplus.ch/live/eds/more4/browser-HLS8/more4.m3u8
 #EXTINF:-1 tvg-id="foodnetwork.uk" tvg-logo="https://picserve.netplus.ch/channels/foodnetwork.png" tvg-country="EN" tvg-language="english" group-title="lifestyle",food network E HD
@@ -824,7 +825,7 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
 #EXTINF:-1 tvg-id="cinefrisson.fr@SD" tvg-logo="https://admin.senderinfo.de/images/yve41C.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ frisson
 http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
-#EXTINF:-1 tvg-id="discovery.fr@SD" tvg-logo="https://admin.senderinfo.de/images/NmQo0K.png" tvg-country="FR" tvg-language="french" group-title="lifestyle",Discovery
+#EXTINF:-1 tvg-id="discovery.fr@SD" tvg-logo="https://pbs.twimg.com/profile_images/2003133137920913408/1BoRwySS_400x400.jpg" tvg-country="FR" tvg-language="french" group-title="lifestyle",Discovery
 http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
 #EXTINF:-1 tvg-id="piwiplus.fr@SD" tvg-logo="https://admin.senderinfo.de/images/lkVfNE.png" tvg-country="FR" tvg-language="french" group-title="cartoon",Piwi+
 http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
@@ -852,3 +853,13 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8
 http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_club/index.m3u8
 #EXTINF:-1 tvg-id="cinefamily.fr@SD" tvg-logo="https://admin.senderinfo.de/images/dUttbS.png" tvg-country="FR" tvg-language="french" group-title="movie",CINÉ+ family
 http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_famiz/index.m3u8
+#EXTINF:-1 tvg-id="udave.uk" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/U%26Dave_%282024%29.svg/250px-U%26Dave_%282024%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",U&Dave
+http://edge01.cdn.omxx.net/live/en/uk/unit/dave/index.m3u8
+#EXTINF:-1 tvg-id="udrama.uk" tvg-logo="" ,U&DRAMA
+http://edge01.cdn.omxx.net/live/en/uk/unit/drama/index.m3u8
+#EXTINF:-1 tvg-id="ugold.uk@ tvg-logo="" ,U&GOLD
+http://edge01.cdn.omxx.net/live/en/uk/unit/gold/index.m3u8
+#EXTINF:-1 tvg-id="utv.uk" tvg-logo="",U&TV
+http://edge01.cdn.omxx.net/live/en/uk/unit/utv/index.m3u8 
+#EXTINF:-1 tvg-id="yesterday.uk" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/U%26Yesterday_%282024%29.svg/250px-U%26Yesterday_%282024%29.svg.png?utm_source=fr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",U&YESTERDAY
+http://edge01.cdn.omxx.net/live/en/uk/unit/yesterday/index.m3u8
